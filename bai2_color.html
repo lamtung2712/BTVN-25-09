@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài tập DOM - Đổi màu chữ</title>
+</head>
+<body>
+  <h1 id="main-title">Chào mừng</h1>
+  <p class="note">Lưu ý 1</p>
+  <p class="note">Lưu ý 2</p>
+  <ul>
+    <li>Item A</li>
+    <li>Item B</li>
+  </ul>
+
+  <script>
+    const title = document.getElementById("main-title");
+    title.style.color = "red";
+
+
+    const notes = document.getElementsByClassName("note");
+    for (let i = 0; i < notes.length; i++) {
+      notes[i].style.color = "blue";
+    }
+
+
+    const items = document.getElementsByTagName("li");
+    for (let i = 0; i < items.length; i++) {
+      items[i].style.color = "green";
+    }
+  </script>
+</body>
+</html>

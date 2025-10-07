@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài tập LocalStorage</title>
+</head>
+<body>
+  <h1>Lưu thông tin người dùng</h1>
+
+  <button id="saveBtn">Lưu người dùng</button>
+  <button id="clearBtn">Xóa thông tin</button>
+
+  <p id="status"></p>
+
+  <script>
+    const saveBtn = document.getElementById("saveBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const status = document.getElementById("status");
+
+
+    saveBtn.addEventListener("click", () => {
+      localStorage.setItem("username", "Nguyen Van A");
+      status.textContent = "Đã lưu người dùng: " + localStorage.getItem("username");
+    });
+
+
+    clearBtn.addEventListener("click", () => {
+      localStorage.removeItem("username");
+      status.textContent = "Đã xóa thông tin người dùng.";
+    });
+
+
+    const savedUser = localStorage.getItem("username");
+    if (savedUser) {
+      status.textContent = "Người dùng hiện tại: " + savedUser;
+    }
+  </script>
+</body>
+</html>

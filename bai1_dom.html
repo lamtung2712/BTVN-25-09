@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài tập DOM</title>
+</head>
+<body>
+  <h1 id="greeting">Xin chào các bạn!</h1>
+  <button id="changeBtn">Đổi lời chào</button>
+
+  <script>
+    const btn = document.getElementById("changeBtn");
+    const greeting = document.getElementById("greeting");
+
+    btn.addEventListener("click", () => {
+      greeting.textContent = "Chào mừng bạn làm lại BTVN!";
+    });
+  </script>
+</body>
+</html>
